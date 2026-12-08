@@ -1,4 +1,5 @@
 import { type DownloadTicket, sleep } from "./api";
+import { t } from "./i18n";
 import {
   type FileContext,
   ciphertextPartLength,
@@ -289,7 +290,7 @@ export async function saveDecryptedDownload(
         // browser download that is still flushing its final bytes to disk.
         frame.src = `/__parcel_download/${token}`;
         frame.hidden = true;
-        frame.title = "安全流式保存";
+        frame.title = t("安全流式保存");
         document.body.append(frame);
       } else if (data.type === "pull" && !consuming && !ending) {
         clearTimeout(timeout);
