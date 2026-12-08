@@ -98,7 +98,7 @@ export function LanguageSwitcher() {
       type="button"
       className="language-switch text-button"
       onClick={() => setLocale(current === "en" ? "zh-CN" : "en")}
-      aria-label={current === "en" ? "切换到中文" : "Switch to English"}
+      aria-label={t(current === "en" ? "切换到中文" : "Switch to English")}
       lang={current === "en" ? "zh-CN" : "en"}
       translate="no"
     >
