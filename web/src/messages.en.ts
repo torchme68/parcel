@@ -581,4 +581,58 @@ export const english: Record<string, string> = {
   "Parcel · 临时文件分享": "Parcel · Temporary file sharing",
   "Parcel，自托管临时文件分享。上传，分享，到期自动清理。":
     "Parcel, self-hosted temporary file sharing. Upload, share, and clean up automatically on expiry.",
+  "R2 暂时不可用，请稍后重试": "R2 is temporarily unavailable. Please try again later",
+  "旧版分享（已停用）": "Older share (disabled)",
+  "V3 使用 Multipart 分块上传": "V3 uses multipart uploads",
+  服务配置尚未完成: "Service configuration is incomplete",
+  "请使用正式访问地址": "Please use the official access URL",
+  "请求路径不正确": "Invalid request path",
+  接口不存在: "Endpoint not found",
+  请求方法不支持: "Request method not supported",
+  请求参数不正确: "Invalid request parameters",
+  请求来源不受信任: "Untrusted request origin",
+  请先登录管理员账户: "Please sign in to the admin account first",
+  "登录服务暂时不可用，请稍后重试": "The login service is temporarily unavailable. Please try again later",
+  "服务正在维护，请稍后重试": "The service is under maintenance. Please try again later",
+  请求正文过大: "Request body too large",
+  "请求正文过大或读取超时": "Request body too large, or the read timed out",
+  "请使用 JSON 请求正文": "Please send a JSON request body",
+  "请求正文必须是单个 JSON 对象": "The request body must be a single JSON object",
+  "服务暂时不可用，请稍后重试": "The service is temporarily unavailable. Please try again later",
+  网关配置尚未完成: "Gateway configuration is incomplete",
+  请求正文读取超时: "Request body read timed out",
+  "Origin 鉴权或响应不正确，请检查服务配置":
+    "Origin authentication or response is invalid. Check the service configuration",
+  "加密块响应没有内容。": "The encrypted chunk response was empty.",
+  "加密块超出预期长度，已停止传输。": "The encrypted chunk exceeded the expected length. The transfer has stopped.",
+  "加密块传输不完整，请继续下载。": "The encrypted chunk transfer is incomplete. Please continue the download.",
+  "安全保存模块尚未就绪，请刷新分享页后重试。":
+    "The secure save module is not ready yet. Refresh the share page and try again.",
+  "下载地址已续签，正在重试当前加密块。": "The download URL has been renewed. Retrying the current encrypted chunk.",
+  "存储服务未返回正确的加密块范围，已停止下载以避免损坏文件。":
+    "The storage service did not return the correct encrypted chunk range. The download was stopped to avoid corrupting the file.",
+  "加密块长度不正确。": "Incorrect encrypted chunk length.",
+  "加密块下载失败。": "Encrypted chunk download failed.",
+  "本机密文缓存已损坏，请清除本机续传缓存后重试。":
+    "The local ciphertext cache is corrupted. Clear the local resume cache and try again.",
+  "本机续传缓存缺少加密块，请继续下载后再保存。":
+    "The local resume cache is missing encrypted chunks. Continue the download before saving.",
+  "文件完整性校验失败，已停止保存。请清除缓存后重试。":
+    "File integrity check failed. Saving has stopped. Clear the cache and try again.",
+  "此浏览器无法流式保存大文件，请使用支持 Service Worker 的最新版浏览器。":
+    "This browser cannot stream-save large files. Use a recent browser with Service Worker support.",
+  "此浏览器无法启动安全流式保存，请使用最新版 Chrome、Edge、Firefox 或 Safari。":
+    "This browser cannot start secure streaming save. Use the latest Chrome, Edge, Firefox, or Safari.",
+  "浏览器未启动保存，请允许此网站下载文件后重试。":
+    "The browser did not start the save. Allow this site to download files and try again.",
+  保存已取消: "Save canceled",
+  安全流式保存: "Secure streaming save",
+  "解密后的文件长度不正确。": "The decrypted file has an incorrect length.",
+  "浏览器已取消保存，密文续传缓存仍保留。":
+    "The browser canceled the save. The ciphertext resume cache is still kept.",
+  "下载保存会话已失效，请返回分享页重试。":
+    "The download save session has expired. Return to the share page and try again.",
+  "保存未开始，请再次点击保存。": "The save has not started. Click save again.",
+  文件保存失败: "File save failed",
+  切换到中文: "Switch to Chinese",
 };
