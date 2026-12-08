@@ -73,7 +73,7 @@ export const english: Record<string, string> = {
   "无法打开本机续传存储。请允许网站存储后重试。":
     "Unable to open local resume storage. Allow site storage and try again.",
   "本机存储升级被另一标签页阻止，请关闭其他 Parcel 页面后重试。":
-    "Another tab is blocking the local storage upgrade. Close other Parcel tabs and try again.",
+    "Another tab is blocking the local storage upgrade. Close other file delivery tabs and try again.",
   本机续传记录保存失败: "Unable to save the local resume record",
   "无法保存本机下载会话标识。": "Unable to save the local download session ID.",
   "本机续传空间不足。已接收的密文会保留；请释放磁盘空间后继续。":
@@ -146,7 +146,7 @@ export const english: Record<string, string> = {
   "加密文件（本机无密钥）": "Encrypted file (key unavailable in this browser)",
   "正在加载…": "Loading…",
   跳到主要内容: "Skip to main content",
-  临时文件分享: "Temporary file sharing",
+  临时文件分享: "Secure file delivery",
   管理入口: "Admin login",
   我的分享: "My shares",
   上传文件: "Upload file",
@@ -160,7 +160,7 @@ export const english: Record<string, string> = {
   "自托管存储，到期自动清理": "Self-hosted storage, automatic expiry cleanup",
   部署手册: "Deployment guide",
   "我用 Parcel 分享了「{0}」\n链接：{1}{2}":
-    "I shared “{0}” with Parcel\nLink: {1}{2}",
+    "I shared “{0}” via Lowcountry Skyworks\nLink: {1}{2}",
   "\n提取码：请向分享者获取": "\nPasscode: ask the sender",
   "\n提取码：{0}": "\nPasscode: {0}",
   "分享文案已选中，请使用系统的复制操作。":
@@ -187,10 +187,10 @@ export const english: Record<string, string> = {
   系统分享: "Share with an app",
   "正在打开…": "Opening…",
   文件: "File",
-  "分享一份文件，": "Share a file.",
+  "分享一份文件，": "Your photos and maps, delivered.",
   "少一份牵挂。": "Leave the rest to us.",
-  "上传，发出链接。": "Upload. Send the link.",
-  "到期自动清理。": "Expiry takes care of cleanup.",
+  "上传，发出链接。": "Download your photos, maps, and reports.",
+  "到期自动清理。": "Links expire on their own.",
   "文件分享，从这里开始。": "File sharing starts here.",
   "验证管理员身份后，上传文件并管理分享。":
     "Sign in as an administrator to upload files and manage shares.",
@@ -198,12 +198,12 @@ export const english: Record<string, string> = {
   "登录后上传文件，创建你的临时分享。":
     "Sign in to upload a file and create a temporary share.",
   管理员密码: "Admin password",
-  "登录 Parcel": "Log in to Parcel",
+  "登录 Parcel": "Log in",
   "正在登录…": "Logging in…",
   "密码由服务器管理员初始化。": "The server administrator sets the password.",
   "已清除 {0} 条已清理记录。": "Removed {0} cleaned-up records.",
   "把文件交给对方，把收尾交给 Parcel。":
-    "Send the file. Let Parcel handle the cleanup.",
+    "Send the file. Let Lowcountry Skyworks handle the cleanup.",
   新建分享: "New share",
   存储用量: "Storage usage",
   "R2 存储额度": "R2 storage quota",
@@ -225,7 +225,7 @@ export const english: Record<string, string> = {
   "本地磁盘可用 {0}": "Local disk available: {0}",
   "Cloudflare 原生后端": "Cloudflare backend",
   "按 Parcel 管理的文件计量，包含尚未释放的临时空间。账户月度免费存储与读写额度以 Cloudflare 为准。":
-    "Usage covers files managed by Parcel, including temporary space awaiting release. Cloudflare determines the account’s monthly free storage and operation quotas.",
+    "Usage covers files managed by Lowcountry Skyworks, including temporary space awaiting release. Cloudflare determines the account’s monthly free storage and operation quotas.",
   个文件: " files",
   刷新: "Refresh",
   清除已清理: "Clear cleaned-up records",
@@ -315,9 +315,9 @@ export const english: Record<string, string> = {
   "正在核对文件并生成分享链接，无需重新上传。":
     "Checking the file and creating the share link. No need to upload again.",
   "文件只保存在本机。分享失效后，Parcel 会自动回收空间。":
-    "The file is stored on this server. Parcel reclaims the space when the share expires.",
+    "The file is stored on this server. Lowcountry Skyworks reclaims the space when the share expires.",
   "文件直传到私有 R2 存储。分享失效后，Parcel 会自动回收空间。":
-    "The file uploads directly to private R2 storage. Parcel reclaims the space when the share expires.",
+    "The file uploads directly to private R2 storage. Lowcountry Skyworks reclaims the space when the share expires.",
   分享规则: "Share settings",
   有效期: "Expires after",
   "{0} 秒": "{0} seconds",
@@ -403,12 +403,12 @@ export const english: Record<string, string> = {
   无法打开分享: "Unable to open share",
   "请检查链接，或联系分享者重新发送。":
     "Check the link or ask the sender to send it again.",
-  "由分享者的 Parcel 服务器交付": "Delivered by the sender’s Parcel server",
+  "由分享者的 Parcel 服务器交付": "Delivered by Lowcountry Skyworks",
   暂时无法连接: "Unable to connect",
   "请刷新页面重试，或稍后再次打开。":
     "Refresh to retry or open this page again later.",
   页面不存在: "Page not found",
-  "返回 Parcel": "Back to Parcel",
+  "返回 Parcel": "Back",
   "本机上传密钥缺失，无法生成可解密链接。请勿清理此浏览器的网站数据。":
     "The upload key is missing from this browser. A decryptable link cannot be created. Keep this browser’s site data.",
   "续传密钥已丢失，无法安全恢复本次上传。请取消任务后重新创建分享。":
@@ -461,7 +461,7 @@ export const english: Record<string, string> = {
   "请设置至少 12 位密码，并确认两次输入一致。":
     "Set a password of at least 12 characters and make sure both entries match.",
   "Parcel 管理员恢复码\n{0}\n\n每个恢复码仅可使用一次，需要同时输入管理员密码。\n重新绑定认证器后，旧恢复码全部失效。请离线妥善保存。\n\n{1}\n":
-    "Parcel admin recovery codes\n{0}\n\nEach recovery code can be used once and requires the admin password.\nEnrolling a new authenticator invalidates all old recovery codes. Store these codes securely offline.\n\n{1}\n",
+    "Lowcountry Skyworks admin recovery codes\n{0}\n\nEach recovery code can be used once and requires the admin password.\nEnrolling a new authenticator invalidates all old recovery codes. Store these codes securely offline.\n\n{1}\n",
   登录成功: "Login successful",
   "正在进入管理页面。若页面未跳转，可使用下方链接。":
     "Opening the admin page. If you are not redirected, use the link below.",
@@ -494,10 +494,10 @@ export const english: Record<string, string> = {
   确认密码: "Confirm password",
   "正在生成二维码…": "Generating QR code…",
   "使用认证器扫描此二维码绑定 Parcel":
-    "Scan this QR code with your authenticator to enroll Parcel",
+    "Scan this QR code with your authenticator to enroll Lowcountry Skyworks",
   "无法扫码？手动输入密钥": "Cannot scan? Enter the key manually",
   "账户：Parcel 管理员；类型：基于时间；6 位数字，每 30 秒更新。":
-    "Account: Parcel Admin. Type: time-based. 6 digits, updated every 30 seconds.",
+    "Account: Lowcountry Skyworks Admin. Type: time-based. 6 digits, updated every 30 seconds.",
   "请在 10 分钟内完成。二维码和密钥可生成登录验证码，请勿分享。":
     "Complete within 10 minutes. The QR code and key generate login codes. Keep them private.",
   动态验证码: "Authenticator code",
@@ -578,9 +578,9 @@ export const english: Record<string, string> = {
   文件不可用: "File unavailable",
   "清除 {0} 条已清理记录？": "Clear {0} cleaned-up records?",
   "第 {0} 页": "Page {0}",
-  "Parcel · 临时文件分享": "Parcel · Temporary file sharing",
+  "Parcel · 临时文件分享": "Lowcountry Skyworks - Secure file delivery",
   "Parcel，自托管临时文件分享。上传，分享，到期自动清理。":
-    "Parcel, self-hosted temporary file sharing. Upload, share, and clean up automatically on expiry.",
+    "Lowcountry Skyworks secure file delivery. Upload, share, and links expire on their own.",
   "R2 暂时不可用，请稍后重试": "R2 is temporarily unavailable. Please try again later",
   "旧版分享（已停用）": "Older share (disabled)",
   "V3 使用 Multipart 分块上传": "V3 uses multipart uploads",

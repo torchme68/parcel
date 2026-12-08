@@ -1,4 +1,4 @@
-import { getLocale, LanguageSwitcher, t, useLocale } from "./i18n";
+import { getLocale, t, useLocale } from "./i18n";
 import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -105,7 +105,6 @@ function ParcelEnvelope({ compact = false }: { compact?: boolean }) {
       </div>
       <div className="envelope-pocket">
         <Package size={24} strokeWidth={1.5} aria-hidden="true" />
-        <span translate="no">Parcel</span>
       </div>
       <span className="envelope-seal">
         <Check size={18} aria-hidden="true" />
@@ -146,11 +145,13 @@ function Shell({
       </a>
       <header>
         <a href={auth ? "/admin" : "/"} className="brand" translate="no">
-          <span className="brand-icon">
-            <Package size={23} aria-hidden="true" />
-          </span>
+          <img
+            src="/logo-header.jpg"
+            alt="Lowcountry Skyworks"
+            className="brand-logo"
+          />
           <span className="brand-wordmark">
-            <strong>Parcel</strong>
+            <strong>Lowcountry Skyworks</strong>
             <span className="brand-tag">{t("临时文件分享")}</span>
           </span>
         </a>
@@ -198,19 +199,6 @@ function Shell({
             <ArrowRight size={15} aria-hidden="true" />
           </a>
         )}
-        <div className="header-tools">
-          <LanguageSwitcher />
-          <a
-            className="github-link"
-            href="https://github.com/hyphy-void/Parcel"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={t("GitHub 仓库（在新标签页打开）")}
-            title={t("GitHub 仓库")}
-          >
-            <span className="github-mark" aria-hidden="true" />
-          </a>
-        </div>
       </header>
       <main id="main-content" tabIndex={-1}>
         <ErrorMessage message={error} />
@@ -219,22 +207,13 @@ function Shell({
       <footer>
         <span>
           <span className="footer-brand" translate="no">
-            Parcel
+            Lowcountry Skyworks
           </span>
-          {t("让文件轻装上路。")}
+          {t("临时文件分享")}
         </span>
         <span>
           <ShieldCheck size={16} aria-hidden="true" />
           <span>{t("自托管存储，到期自动清理")}</span>
-          <a
-            href={
-              getLocale() === "en"
-                ? "https://parcelwiki.pages.dev/"
-                : "https://parcelwiki.pages.dev/zh.html"
-            }
-          >
-            {t("部署手册")}
-          </a>
         </span>
       </footer>
     </div>
@@ -482,11 +461,7 @@ const LoginVisual = React.memo(
           data-busy={busy}
         >
           <div className="story-copy">
-            <p className="story-title">
-              {t("分享一份文件，")}
-              <br />
-              {t("少一份牵挂。")}
-            </p>
+            <p className="story-title">{t("分享一份文件，")}</p>
             <p>
               {t("上传，发出链接。")}
               <br />

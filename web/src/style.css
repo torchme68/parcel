@@ -8,29 +8,33 @@
   -webkit-font-smoothing: antialiased;
   font-weight: 400;
   line-height: 1.6;
-  --orange: #ff8126;
-  --stage-ink: #151715;
-  --stage-track: #15171533;
-  --envelope-sheet: #f5f5f2;
-  --envelope-line: #c6c9c1;
-  --tap-highlight: #ff812640;
-  --backdrop: #15171599;
-  --background: #f5f5f2;
+  /* Gold accent kept under the --orange name: login.css (not rebranded)
+     also reads var(--orange). */
+  --orange: #b7791f;
+  --stage: #1e3a26;
+  --on-stage: #f5f2e8;
+  --stage-ink: #0f2115;
+  --stage-track: #0f211533;
+  --envelope-sheet: #f4f3ed;
+  --envelope-line: #c7c2ac;
+  --tap-highlight: #b7791f40;
+  --backdrop: #0f211599;
+  --background: #f4f3ed;
   --paper: #ffffff;
-  --ink: #151715;
-  --muted: #565d59;
-  --accent: #151715;
-  --accent-hover: #000000;
-  --on-accent: #ffffff;
-  --soft: #e8eae5;
-  --soft-hover: #dde0d9;
-  --subtle: #f0f1ed;
-  --control-border: #777e75;
-  --mint: #dce9d9;
-  --success-text: #234926;
-  --meter-track: #d1d5cc;
-  --meter-fill: #151715;
-  --icon-muted: #565d59;
+  --ink: #142118;
+  --muted: #4c5a50;
+  --accent: #1e3a26;
+  --accent-hover: #0f2115;
+  --on-accent: #f5f2e8;
+  --soft: #e9e7da;
+  --soft-hover: #ded9c6;
+  --subtle: #efece1;
+  --control-border: #6d7268;
+  --mint: #dbe7d6;
+  --success-text: #1e3a26;
+  --meter-track: #d3cfbc;
+  --meter-fill: #1e3a26;
+  --icon-muted: #4c5a50;
   --error-text: #8b2119;
   --error-bg: #fce6df;
   --danger: #8b2119;
@@ -177,8 +181,8 @@ fieldset {
   width: 100%;
   padding: 18px var(--space);
   gap: 28px;
-  background: var(--orange);
-  color: var(--stage-ink);
+  background: var(--stage);
+  color: var(--on-stage);
 }
 .app header > nav,
 .app header > .text-button {
@@ -200,14 +204,14 @@ fieldset {
 }
 .brand-wordmark {
   display: inline-flex;
-  align-items: center;
-  gap: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
 }
-.brand-icon {
-  display: grid;
-  place-items: center;
-  width: 36px;
+.brand-logo {
   height: 44px;
+  width: auto;
+  display: block;
 }
 .brand-tag {
   font-size: var(--small);
@@ -231,7 +235,7 @@ nav > a:hover {
   text-decoration: underline;
 }
 .app header :focus-visible {
-  outline-color: var(--stage-ink);
+  outline-color: var(--on-stage);
 }
 main {
   max-width: 1360px;
@@ -261,34 +265,10 @@ footer > span:last-child {
   font-size: var(--lead);
   margin-right: 12px;
 }
-.github-link {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
-}
-.header-tools {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  grid-column: 3;
-  grid-row: 1;
-}
 .language-switch {
   min-height: 44px;
   padding: 8px;
   white-space: nowrap;
-}
-.github-link:hover {
-  background: var(--stage-ink);
-  color: var(--orange);
-}
-.github-mark {
-  width: 23px;
-  height: 23px;
-  background: currentColor;
-  mask: url("./assets/github.svg") center / contain no-repeat;
 }
 .page-heading {
   display: flex;
@@ -560,7 +540,7 @@ footer > span:last-child {
   background: var(--mint);
   color: var(--success-text);
 }
-/* The folded envelope is Parcel's own mark, shared with the guide's orange stage. */
+/* The folded envelope mark, now in the green/gold palette. */
 .parcel-envelope {
   position: relative;
   width: 260px;
@@ -600,12 +580,6 @@ footer > span:last-child {
   color: var(--orange);
   background: var(--stage-ink);
   clip-path: polygon(0 0, 50% 24%, 100% 0, 100% 100%, 0 100%);
-}
-.envelope-pocket span {
-  font-size: 18px;
-  font-weight: 750;
-  line-height: 24px;
-  letter-spacing: -0.04em;
 }
 .envelope-seal {
   position: absolute;
@@ -649,10 +623,6 @@ footer > span:last-child {
 .envelope-small .envelope-pocket svg {
   width: 17px;
   height: 17px;
-}
-.envelope-small .envelope-pocket span {
-  font-size: 14px;
-  line-height: 20px;
 }
 .envelope-small .envelope-seal {
   bottom: 15px;
@@ -1242,22 +1212,24 @@ footer > span:last-child {
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --background: #181b18;
-    --paper: #242824;
-    --ink: #f5f5f2;
-    --muted: #b9c0b6;
-    --accent: #ff8126;
-    --accent-hover: #ff9a50;
-    --on-accent: #151715;
-    --soft: #30362f;
-    --soft-hover: #3c443a;
-    --subtle: #292e28;
-    --control-border: #8f998a;
+    --background: #0f2115;
+    --paper: #142118;
+    --ink: #f5f2e8;
+    --muted: #b3bfae;
+    --accent: #b7791f;
+    --accent-hover: #d9a441;
+    --stage: #0f2115;
+    --on-stage: #f5f2e8;
+    --on-accent: #0f2115;
+    --soft: #1e3a26;
+    --soft-hover: #2a4a33;
+    --subtle: #182b1e;
+    --control-border: #93a08f;
     --mint: #2e4430;
     --success-text: #c4e6bb;
     --meter-track: #4d5848;
-    --meter-fill: #ff8126;
-    --icon-muted: #b9c0b6;
+    --meter-fill: #b7791f;
+    --icon-muted: #b3bfae;
     --error-text: #ffb6a3;
     --error-bg: #482b24;
     --danger: #ffb6a3;
@@ -1303,6 +1275,12 @@ footer > span:last-child {
   .public-app header > .text-button {
     grid-column: 1 / -1;
     grid-row: 2;
+  }
+  .brand strong {
+    font-size: 22px;
+  }
+  .brand-logo {
+    height: 36px;
   }
   nav > a {
     padding: 10px 14px;
