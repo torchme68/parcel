@@ -3,9 +3,9 @@ import { english } from "./messages.en";
 
 export type Locale = "zh-CN" | "en";
 const storageKey = "parcel.language";
-let locale: Locale = "zh-CN";
+let locale: Locale = "en";
 try {
-  if (localStorage.getItem(storageKey) === "en") locale = "en";
+  if (localStorage.getItem(storageKey) === "zh-CN") locale = "zh-CN";
 } catch {
   // Language switching still works when browser storage is unavailable.
 }
