@@ -146,7 +146,7 @@ function Shell({
       <header>
         <a href={auth ? "/admin" : "/"} className="brand" translate="no">
           <img
-            src="/logo-header.jpg"
+            src="/assets/logo-header.jpg"
             alt="Lowcountry Skyworks"
             className="brand-logo"
           />
