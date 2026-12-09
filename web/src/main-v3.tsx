@@ -144,7 +144,7 @@ function Shell({
         {t("跳到主要内容")}
       </a>
       <header>
-        <a href="/" className="brand" translate="no">
+        <a href="https://lowcountryskyworks.com/" className="brand" translate="no">
           <img
             src="/assets/logo-header.jpg"
             alt="Lowcountry Skyworks"
