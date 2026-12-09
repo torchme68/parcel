@@ -211,10 +211,6 @@ function Shell({
           </span>
           {t("临时文件分享")}
         </span>
-        <span>
-          <ShieldCheck size={16} aria-hidden="true" />
-          <span>{t("自托管存储，到期自动清理")}</span>
-        </span>
       </footer>
     </div>
   );
