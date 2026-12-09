@@ -144,7 +144,7 @@ function Shell({
         {t("跳到主要内容")}
       </a>
       <header>
-        <a href={auth ? "/admin" : "/"} className="brand" translate="no">
+        <a href="/" className="brand" translate="no">
           <img
             src="/assets/logo-header.jpg"
             alt="Lowcountry Skyworks"
@@ -152,7 +152,6 @@ function Shell({
           />
           <span className="brand-wordmark">
             <strong>Lowcountry Skyworks</strong>
-            <span className="brand-tag">{t("临时文件分享")}</span>
           </span>
         </a>
         {auth ? (
